@@ -1,0 +1,15 @@
+{
+  "name": "typewriter-keys",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File ./build-installer.ps1"
+  },
+  "dependencies": {
+    "node-web-audio-api": "^2.3.0",
+    "systray2": "^2.1.4",
+    "uiohook-napi": "^1.5.5"
+  }
+}
