@@ -12,7 +12,7 @@ A minimal, lightweight Windows system-tray app that plays synthesized mechanical
 ---
 
 ## Install (Windows)
-1. Download **`TypewriterKeysSetup.exe`** from **Releases**.
+1. Download **[TypewriterKeysSetup.exe](https://github.com/Krish-Dua/Typewriter-Keys/releases/latest/download/TypewriterKeysSetup.exe)** (or view all downloads on the [v1.0.0 release page](https://github.com/Krish-Dua/Typewriter-Keys/releases/tag/v1.0.0)).
 2. Run the installer (installs per-user into `%LocalAppData%\Programs\TypewriterKeys` — no Admin prompt required).
 3. Launch **TypewriterKeys** from the Start Menu, and use the **`T`** icon in the system tray to mute, toggle startup, or quit.
 
